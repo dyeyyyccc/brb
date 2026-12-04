@@ -10,5 +10,5 @@ One screen: what Claude Code, Codex and Gemini CLI did while you were gone, and 
 npx @john_carl/brb
 Local files only. No API key.
 
-https://github.com/JohnCarl-30/brb
+https://github.com/dyeyyyccc/brb
 ```

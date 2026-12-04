@@ -6,7 +6,7 @@ Title:
 Show HN: brb – see what all your AI coding sessions did while you were away
 ```
 
-URL: https://github.com/JohnCarl-30/brb
+URL: https://github.com/dyeyyyccc/brb
 
 Text:
 
@@ -19,7 +19,7 @@ It reads local files only and makes no network calls of its own. No API key, no 
 
 There is also a Claude Code plugin that briefs new sessions on the others in the project.
 
-https://github.com/JohnCarl-30/brb
+https://github.com/dyeyyyccc/brb
 ```
 
 Notes for the owner:

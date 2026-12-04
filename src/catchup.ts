@@ -42,7 +42,7 @@ export const FIRST_RUN_MS = 8 * 60 * 60_000;
 const MAX_FILES = 5;
 const MAX_NEXT = 3;
 const ASKED_MAX = 300;
-export const HOOK_HINT = 'tip: a quiet Claude tool call can be a permission prompt. The brb plugin shows those as waiting: github.com/JohnCarl-30/brb#claude-code-plugin';
+export const HOOK_HINT = 'tip: a quiet Claude tool call can be a permission prompt. The brb plugin shows those as waiting: github.com/dyeyyyccc/brb#claude-code-plugin';
 const ORDER: Status[] = ['waiting', 'finished', 'failed', 'working', 'idle'];
 // Session text ends up in commands people paste into a shell: quote what isn't plainly safe. A leading ~/ stays outside the quotes so it still expands.
 const quote = (s: string): string => (/^[A-Za-z0-9._/~@+-]+$/.test(s) ? s : `'${s.replaceAll("'", "'\\''")}'`);
