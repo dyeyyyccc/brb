@@ -1,7 +1,7 @@
 name: Release
 
 # Publishes a GitHub Release for a new version on main, with the Gemini CLI extension as its one asset.
-# `gemini extensions install https://github.com/JohnCarl-30/brb` downloads the latest release's asset.
+# `gemini extensions install https://github.com/dyeyyyccc/brb` downloads the latest release's asset.
 on:
   push:
     branches: [main]

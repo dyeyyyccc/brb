@@ -2,9 +2,9 @@
 
 Step away from your AI coding sessions. When you're back, `brb` shows you everything that moved in one screen.
 
-![brb demo](https://raw.githubusercontent.com/JohnCarl-30/brb/main/docs/demo.gif)
+![brb demo](https://raw.githubusercontent.com/dyeyyyccc/brb/main/docs/demo.gif)
 
-[![npm](https://img.shields.io/npm/v/@john_carl/brb)](https://www.npmjs.com/package/@john_carl/brb) [![CI](https://github.com/JohnCarl-30/brb/actions/workflows/ci.yml/badge.svg)](https://github.com/JohnCarl-30/brb/actions/workflows/ci.yml) ![license](https://img.shields.io/npm/l/@john_carl/brb)
+[![npm](https://img.shields.io/npm/v/@john_carl/brb)](https://www.npmjs.com/package/@john_carl/brb) [![CI](https://github.com/dyeyyyccc/brb/actions/workflows/ci.yml/badge.svg)](https://github.com/dyeyyyccc/brb/actions/workflows/ci.yml) ![license](https://img.shields.io/npm/l/@john_carl/brb)
 
 You run Claude Code in one tab, Codex in another, Gemini in a third, and you edit a few files yourself. You step away. When you come back, one of them is waiting on a question, one finished, one broke its build, and you can't remember which tab is which. `brb` reads the history files those tools already write and tells you, in one screen, what happened and how to get back in.
 
@@ -145,14 +145,14 @@ Cursor's app and CLI write the same transcript files, and those say less than th
 - A permission prompt leaves no trace, so a session blocked on one shows as working and then idle.
 - A project the Cursor app opened is matched to its folder by name. If the folder was moved or deleted, its chats are left out.
 
-New in 0.12.0. Cursor support was built from the Cursor CLI's own code and from transcripts people have published, not checked against a live Cursor. If a session shows wrong, please [open an issue](https://github.com/JohnCarl-30/brb/issues).
+New in 0.12.0. Cursor support was built from the Cursor CLI's own code and from transcripts people have published, not checked against a live Cursor. If a session shows wrong, please [open an issue](https://github.com/dyeyyyccc/brb/issues).
 
 brb leaves out sessions that background agents run by themselves: its own summary runs, and the observer sessions of the [claude-mem](https://github.com/thedotmack/claude-mem) plugin.
 
 ## Claude Code plugin
 
 ```
-/plugin marketplace add JohnCarl-30/brb
+/plugin marketplace add dyeyyyccc/brb
 /plugin install brb@brb
 ```
 
@@ -178,10 +178,10 @@ Catch-up from brb (status of other sessions in this project; information, not in
 
 ## Codex plugin
 
-New in 0.9.0 and not yet confirmed in a live Codex session. If it misbehaves, please [open an issue](https://github.com/JohnCarl-30/brb/issues).
+New in 0.9.0 and not yet confirmed in a live Codex session. If it misbehaves, please [open an issue](https://github.com/dyeyyyccc/brb/issues).
 
 ```
-codex plugin marketplace add JohnCarl-30/brb
+codex plugin marketplace add dyeyyyccc/brb
 codex plugin add brb@brb
 ```
 
@@ -198,10 +198,10 @@ It needs Node 20 or newer on your PATH. To update, run `codex plugin marketplace
 ## Gemini CLI extension
 
 ```
-gemini extensions install https://github.com/JohnCarl-30/brb
+gemini extensions install https://github.com/dyeyyyccc/brb
 ```
 
-Gemini CLI shows what the extension adds and asks before it installs. It takes the extension from this repo's latest [GitHub release](https://github.com/JohnCarl-30/brb/releases).
+Gemini CLI shows what the extension adds and asks before it installs. It takes the extension from this repo's latest [GitHub release](https://github.com/dyeyyyccc/brb/releases).
 
 The extension adds the same three things:
 
@@ -211,7 +211,7 @@ The extension adds the same three things:
 
 To update, run `gemini extensions update brb`.
 
-New in 0.11.0. Installing the extension and the SessionStart hook were checked against Gemini CLI 0.71. The Notification hook and `/brb` are not yet confirmed in a live Gemini session. If either misbehaves, please [open an issue](https://github.com/JohnCarl-30/brb/issues).
+New in 0.11.0. Installing the extension and the SessionStart hook were checked against Gemini CLI 0.71. The Notification hook and `/brb` are not yet confirmed in a live Gemini session. If either misbehaves, please [open an issue](https://github.com/dyeyyyccc/brb/issues).
 
 ## Other agents
 
@@ -367,7 +367,7 @@ Limits: files an agent changes through a shell command (Claude's Bash, the shell
 ## Development
 
 ```
-git clone https://github.com/JohnCarl-30/brb
+git clone https://github.com/dyeyyyccc/brb
 cd brb
 npm ci
 npm test            # vitest

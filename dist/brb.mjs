@@ -1135,7 +1135,7 @@ var FIRST_RUN_MS = 8 * 60 * 6e4;
 var MAX_FILES = 5;
 var MAX_NEXT = 3;
 var ASKED_MAX = 300;
-var HOOK_HINT = "tip: a quiet Claude tool call can be a permission prompt. The brb plugin shows those as waiting: github.com/JohnCarl-30/brb#claude-code-plugin";
+var HOOK_HINT = "tip: a quiet Claude tool call can be a permission prompt. The brb plugin shows those as waiting: github.com/dyeyyyccc/brb#claude-code-plugin";
 var ORDER = ["waiting", "finished", "failed", "working", "idle"];
 var quote = (s) => /^[A-Za-z0-9._/~@+-]+$/.test(s) ? s : `'${s.replaceAll("'", "'\\''")}'`;
 var quotePath = (p) => p.startsWith("~/") ? `~/${quote(p.slice(2))}` : quote(p);

@@ -6,7 +6,7 @@ Everything here is for the owner. Nothing in this repo posts, publishes or opens
 
 - [x] The repo is public and `docs/demo.gif` shows in the README.
 - [x] `@john_carl/brb` is published to npm, and `npx @john_carl/brb` works on a machine that has never seen it.
-- [x] `/plugin marketplace add JohnCarl-30/brb` and `/plugin install brb@brb` work in a fresh Claude Code.
+- [x] `/plugin marketplace add dyeyyyccc/brb` and `/plugin install brb@brb` work in a fresh Claude Code.
 - [ ] Publish the version with the new GIF, so the npm page shows the current README.
 - [x] Verify each awesome list below exists and read its contributing rules first.
 - [ ] `hesreallyhim/awesome-claude-code`: submit by hand through their issue form on or after 2026-11-19 (`awesome-claude-code.md` has the fields). No PR.

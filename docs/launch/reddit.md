@@ -1,6 +1,6 @@
 # Reddit drafts
 
-Link in both: https://github.com/JohnCarl-30/brb. Attach `docs/demo.gif`. Check each subreddit's self-promotion rules before posting.
+Link in both: https://github.com/dyeyyyccc/brb. Attach `docs/demo.gif`. Check each subreddit's self-promotion rules before posting.
 
 ## r/ClaudeAI (leads with the plugin and /recap)
 
@@ -21,11 +21,11 @@ The plugin adds three things:
 - A Notification hook that marks a session blocked on a permission prompt as waiting on you.
 - /brb, which prints the catch-up inside Claude Code.
 
-Install: /plugin marketplace add JohnCarl-30/brb, then /plugin install brb@brb. It needs Node 20 or newer.
+Install: /plugin marketplace add dyeyyyccc/brb, then /plugin install brb@brb. It needs Node 20 or newer.
 
 It reads local files only and makes no network calls of its own. No API key. Without the plugin, npx @john_carl/brb works from any terminal.
 
-https://github.com/JohnCarl-30/brb
+https://github.com/dyeyyyccc/brb
 ```
 
 ## r/ChatGPTCoding (leads with cross-tool)
@@ -47,5 +47,5 @@ It reads local files only and makes no network calls of its own. If you have an 
 
 Codex and Gemini are detected for questions they asked. Claude Code also gets plans and permission prompts, with the plugin. To brief a Codex or Gemini agent, add "Run `npx @john_carl/brb --brief` before starting a task" to AGENTS.md or GEMINI.md. Cursor support is planned for v1.1.
 
-https://github.com/JohnCarl-30/brb
+https://github.com/dyeyyyccc/brb
 ```
